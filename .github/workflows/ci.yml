@@ -22,4 +22,4 @@ jobs:
         python-version : "3.12"
 
     - name : Run Python File
-      run : pyton main.py
+      run : python main.py
